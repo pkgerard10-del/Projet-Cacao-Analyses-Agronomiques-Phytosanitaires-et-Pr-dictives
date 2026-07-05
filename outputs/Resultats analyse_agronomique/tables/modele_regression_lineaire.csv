@@ -1,0 +1,2 @@
+MSE,R2,Coefficients
+16496.05932616499,0.09598346228764831,"{'age_verger': np.float64(-0.4350977317164554), 'densite_plt': np.float64(0.034667755037545114), 'ombrage_score': np.float64(-17.566548196538058), 'pluie_mm': np.float64(-0.08093433305907415), 'humid_pct': np.float64(-3.9408860378161186), 'temp_C': np.float64(0.037969080337611205), 'ph': np.float64(-0.874781798802316)}"
